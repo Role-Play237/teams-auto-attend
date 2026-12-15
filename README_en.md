@@ -61,7 +61,3 @@ termux-wake-lock && proot-distro login ubuntu -- bash -c "cd /root/teams-bot && 
 * `/screen` — take a room screenshot now
 * `/status` — view status, bot clock, and queue
 * `/stop` — leave meeting and clear queue
-
-```
-
-```
