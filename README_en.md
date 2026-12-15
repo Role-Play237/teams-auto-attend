@@ -39,6 +39,7 @@ node login_en.js
 
 
 *(If using system Chromium installed via `apt`, set `CHROME_PATH=/usr/bin/chromium` in `.env`.)*
+
 4. **Run the bot with Android sleep protection:**
 Exit Ubuntu (`exit`) and launch the bot from the main Termux shell:
 ```bash
