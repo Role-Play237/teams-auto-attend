@@ -39,6 +39,7 @@ node login.js
 
 
 *(В `.env` при необходимости укажите `CHROME_PATH=/usr/bin/chromium`, если системный Chromium установлен через `apt`).*
+
 4. **Запустите бота с защитой от засыпания Android:**
 Выйдите из Ubuntu (`exit`) и запускайте бота из основного окна Termux:
 ```bash
