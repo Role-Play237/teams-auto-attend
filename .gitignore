@@ -1,0 +1,10 @@
+node_modules/
+profile/
+profile_guest/
+state.json
+url.txt
+.env
+*.log
+*.png
+*.jpg
+fallback_url.txt

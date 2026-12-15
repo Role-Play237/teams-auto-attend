@@ -1,0 +1,1 @@
+const fs=require("fs"),path=require("path"),ep=path.join(__dirname,".env");if(fs.existsSync(ep)){for(const l of fs.readFileSync(ep,"utf8").split(/\r?\n/)){const t=l.trim();if(!t||t.startsWith("#"))continue;const eq=t.indexOf("=");if(eq>0){const k=t.slice(0,eq).trim(),v=t.slice(eq+1).trim().replace(/^["']|["']$/g,"");if(!process.env[k])process.env[k]=v;}}}

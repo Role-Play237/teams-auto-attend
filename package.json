@@ -1,0 +1,18 @@
+{
+  "name": "teams-auto-attend",
+  "version": "1.0.0",
+  "description": "Automated Microsoft Teams meeting attendance bot via Playwright with Telegram control",
+  "main": "bot.js",
+  "scripts": {
+    "login": "node login.js",
+    "join": "node join.js",
+    "bot": "node bot.js",
+    "login:en": "node login_en.js",
+    "join:en": "node join_en.js",
+    "bot:en": "node bot_en.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}
